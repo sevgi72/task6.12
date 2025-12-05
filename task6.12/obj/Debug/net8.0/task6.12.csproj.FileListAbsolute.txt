@@ -1,0 +1,14 @@
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\bin\Debug\net8.0\task6.12.exe
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\bin\Debug\net8.0\task6.12.deps.json
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\bin\Debug\net8.0\task6.12.runtimeconfig.json
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\bin\Debug\net8.0\task6.12.dll
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\bin\Debug\net8.0\task6.12.pdb
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\obj\Debug\net8.0\task6.12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\obj\Debug\net8.0\task6.12.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\obj\Debug\net8.0\task6.12.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\obj\Debug\net8.0\task6.12.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\obj\Debug\net8.0\task6.12.dll
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\obj\Debug\net8.0\refint\task6.12.dll
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\obj\Debug\net8.0\task6.12.pdb
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\obj\Debug\net8.0\task6.12.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Desktop\task6.12\task6.12\obj\Debug\net8.0\ref\task6.12.dll

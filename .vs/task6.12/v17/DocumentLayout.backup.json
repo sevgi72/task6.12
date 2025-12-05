@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\OneDrive\\Desktop\\task6.12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B5C9265-EB0F-413D-B8C9-B451B79B5644}|task6.12\\task6.12.csproj|c:\\users\\pc\\onedrive\\desktop\\task6.12\\task6.12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B5C9265-EB0F-413D-B8C9-B451B79B5644}|task6.12\\task6.12.csproj|solutionrelative:task6.12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B5C9265-EB0F-413D-B8C9-B451B79B5644}|task6.12\\task6.12.csproj|c:\\users\\pc\\onedrive\\desktop\\task6.12\\task6.12\\data\\products.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1B5C9265-EB0F-413D-B8C9-B451B79B5644}|task6.12\\task6.12.csproj|solutionrelative:task6.12\\data\\products.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B5C9265-EB0F-413D-B8C9-B451B79B5644}|task6.12\\task6.12.csproj|c:\\users\\pc\\onedrive\\desktop\\task6.12\\task6.12\\data\\users.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1B5C9265-EB0F-413D-B8C9-B451B79B5644}|task6.12\\task6.12.csproj|solutionrelative:task6.12\\data\\users.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Products.json",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\task6.12\\task6.12\\Data\\Products.json",
+              "RelativeDocumentMoniker": "task6.12\\Data\\Products.json",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\task6.12\\task6.12\\Data\\Products.json",
+              "RelativeToolTip": "task6.12\\Data\\Products.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T19:26:59.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Users.json",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\task6.12\\task6.12\\Data\\Users.json",
+              "RelativeDocumentMoniker": "task6.12\\Data\\Users.json",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\task6.12\\task6.12\\Data\\Users.json",
+              "RelativeToolTip": "task6.12\\Data\\Users.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T19:26:41.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\task6.12\\task6.12\\Program.cs",
+              "RelativeDocumentMoniker": "task6.12\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\task6.12\\task6.12\\Program.cs",
+              "RelativeToolTip": "task6.12\\Program.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAAAB8BAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T19:25:17.21Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
